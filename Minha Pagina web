@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Profissional</title>
+    <link rel="stylesheet" href="mapaFront.css">
+</head>
+<body>
+
+<header id="inicio">
+    <div class="header-container">
+
+        <img src="https://avatars.githubusercontent.com/u/261425854?v=4" alt="Minha Foto de Perfil" class="avatar">
+        <h1>Jean Carlos Fernandes</h1>
+        <p class="tagline">"Transformando ideias em código e construindo o futuro da Web."</p>
+    </div>
+
+
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre Mim</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main class="main-container">
+
+    <div class="conteudo-esquerdo">
+
+        <section id="sobre" class="card">
+            <h2>Sobre Mim</h2>
+            <p>Olá! Seja bem-vindo à minha Landing Page. Sou estudante de Programação Front-End e apaixonado por tecnologia. Atualmente, estou desenvolvendo minhas habilidades em criar interfaces modernas, limpas, acessíveis e totalmente responsivas utilizando HTML, CSS e JavaScript.</p>
+            <p>Busco constantemente aprender novas metodologidades e padrões de mercado para me destacar como um profissional versátil e focado na experiência do usuário.</p>
+        </section>
+
+
+        <section id="habilidades" class="card">
+            <h2>Habilidades Técnicas</h2>
+            <ul class="lista-habilidades">
+                <li><strong>HTML5:</strong> Estruturação semântica e acessibilidade (WAI/WCAG).</li>
+                <li><strong>CSS3:</strong> Layouts modernos (Flexbox/Grid), animações e design responsivo.</li>
+                <li><strong>JavaScript (ES6):</strong> Manipulação de DOM, variáveis (let/const) e lógica dinâmica.</li>
+                <li><strong>Ferramentas:</strong> Git, GitHub e VS Code.</li>
+            </ul>
+        </section>
+
+
+        <section id="projetos" class="card">
+            <h2>Meus Projetos</h2>
+            <div class="grid-projetos">
+
+                <article class="projeto-item">
+                    <h3>01. Quiz Interativo em JavaScript</h3>
+                    <p>Um jogo dinâmico de perguntas e respostas desenvolvido para navegadores. O projeto utiliza manipulação avançada de DOM e sorteio aleatório de perguntas através de arrays de objetos.</p>
+                </article>
+
+
+                <article class="projeto-item">
+                    <h3>02. Landing Page Promocional</h3>
+                    <p>Desenvolvimento de um hotsite focado em conversão com design minimalista (flat design), priorizando a velocidade de carregamento e adaptação perfeita para dispositivos móveis.</p>
+                </article>
+            </div>
+        </section>
+    </div>
+
+
+    <aside class="barra-lateral card">
+        <h2>Curiosidades & Links</h2>
+        <h3>💡 Hobbies</h3>
+        <p>Nas horas vagas gosto de ler sobre tecnologia, jogar videogames, ouvir podcasts e praticar esportes ao ar livre.</p>
+
+        <h3>🌐 Redes Profissionais</h3>
+        <ul class="links-uteis">
+            <li><a href="https://github.com/jeancfernandes01-dotcom" target="_blank">💻 GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/jean-fernandes-ads/" target="_blank">👔 LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/jean_cfernandes/" target="_blank">📸 Instagram</a></li>
+        </ul>
+    </aside>
+
+</main>
+
+<footer id="contato">
+    <p>📨 Contato: <a href="jeancfernandes01@gmail.com">jeancfernandes01@gmail.com</a></p>
+    <p>&copy; 2026 Jean Carlos Fernandes. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
